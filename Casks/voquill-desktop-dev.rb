@@ -1,6 +1,6 @@
 cask "voquill-desktop-dev" do
-  version "0.0.662"
-  sha256 "55bdb24e0a652779de0198c4831190ceece8d0835189df0084bfc2fa058b086c"
+  version "0.0.663"
+  sha256 "5926c273e68e26ee3b8a123ef3009c383b502d971d936e928f5e888b32d471f6"
 
   url "https://github.com/voquill/voquill/releases/download/desktop-dev-v#{version}/VoquillDev_#{version}_universal.dmg"
   name "Voquill (dev)"
